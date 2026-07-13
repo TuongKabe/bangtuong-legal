@@ -6,7 +6,8 @@
   "license": "UNLICENSED",
   "scripts": {
     "deploy": "wrangler pages deploy .",
-    "deploy:preview": "wrangler pages deploy . --branch=preview"
+    "deploy:preview": "wrangler pages deploy . --branch=preview",
+    "build": "mkdir -p dist && cp privacy.html terms.html README.md dist/"
   },
   "devDependencies": {
     "wrangler": "4.110.0"
