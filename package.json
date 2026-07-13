@@ -1,0 +1,14 @@
+{
+  "name": "bangtuong-legal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static ToS + Privacy pages for Kabe App (Postiz + TikTok Shop integration)",
+  "license": "UNLICENSED",
+  "scripts": {
+    "deploy": "wrangler pages deploy .",
+    "deploy:preview": "wrangler pages deploy . --branch=preview"
+  },
+  "devDependencies": {
+    "wrangler": "4.110.0"
+  }
+}
