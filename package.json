@@ -7,7 +7,7 @@
   "scripts": {
     "deploy": "wrangler pages deploy .",
     "deploy:preview": "wrangler pages deploy . --branch=preview",
-    "build": "mkdir -p dist && cp privacy.html terms.html README.md dist/"
+    "build": "mkdir -p dist && cp privacy.html terms.html README.md dist/ && cp privacy.html dist/index.html"
   },
   "devDependencies": {
     "wrangler": "4.110.0"
