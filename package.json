@@ -7,7 +7,7 @@
   "scripts": {
     "deploy": "wrangler pages deploy .",
     "deploy:preview": "wrangler pages deploy . --branch=preview",
-    "build": "mkdir -p dist && cp privacy.html terms.html README.md dist/ && cp privacy.html dist/index.html"
+    "build": "node -e \"const fs=require('fs');fs.rmSync('dist',{recursive:true,force:true});fs.mkdirSync('dist',{recursive:true});for(const f of ['privacy.html','terms.html'])fs.copyFileSync(f,'dist/'+f);for(const f of fs.readdirSync('.').filter(f=>/^tiktok.*\\.txt$/.test(f)))fs.copyFileSync(f,'dist/'+f);fs.copyFileSync('privacy.html','dist/index.html');\""
   },
   "devDependencies": {
     "wrangler": "4.110.0"
